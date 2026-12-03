@@ -242,7 +242,14 @@
       z-index: 60;
       transition: width 0.1s linear;
     }
-  </style>
+  
+.booking-pair { display:flex; flex-wrap:wrap; gap:12px; justify-content:inherit; max-width:100%; }
+.booking-link { padding:14px 20px; font-size:12px; text-transform:uppercase; text-align:center; max-width:100%; }
+.booking-icon { width:24px; height:24px; flex:0 0 24px; }
+.booking-vk { background:#1b1b1a; animation:none; box-shadow:none; border:1px solid #777; }
+.text-center .booking-pair { justify-content:center; }
+@media(max-width:600px){ .booking-pair { width:100%; flex-direction:column; } .booking-link { width:100%; } }
+</style>
 </head>
 <body class="editorial-surface pb-24 sm:pb-12">
   <div id="scroll-progress"></div>
@@ -287,12 +294,7 @@
             Привет! Меня зовут Виктория, и моя суперсила — включать ваше сияние на максимум. Я делаю ресницы, с которыми не хочется краситься, а хочется просто ловить взгляды. Лёгкие, эстетичные, будто ваши родные, но еще лучше. Если вы готовы выглядеть безупречно 24/7 — пора нажать кнопку и записаться ко мне!
           </p>
           <div class="flex flex-wrap items-center gap-3">
-            <a href="https://max.ru/u/f9LHodD0cOLBWJoC9uUm-FlZE81JC3dlVoa8VWN6B4f4lcFpCCd5fZB3dCs"
-               target="_blank" rel="noopener noreferrer"
-               class="cta-max px-7 py-3.5 text-xs sm:text-sm uppercase tracking-wider">
-              <span>Записаться на наращивание</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
-            </a>
+            <div class="booking-pair"><a href="https://max.ru/u/f9LHodD0cOLBWJoC9uUm-FlZE81JC3dlVoa8VWN6B4f4lcFpCCd5fZB3dCs" target="_blank" rel="noopener noreferrer" class="cta-max booking-link booking-max" aria-label="Записаться на наращивание через MAX"><svg class="booking-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.1 2 2 6.2 2 12c0 3.2 1.1 5.6 2.8 7.4L4 23l4.4-2.1c1.1.4 2.3.6 3.6.6 5.9 0 10-4 10-9.5S17.9 2 12 2Z"/><path fill="#d34364" d="M7 12c0-3 2-5 5-5s5 2 5 5-2 5-5 5c-1 0-1.8-.2-2.5-.6L7 18l.6-3C7.2 14.2 7 13.2 7 12Z"/></svg><span>Записаться на наращивание</span></a><a href="https://vk.ru/viktori__r" target="_blank" rel="noopener noreferrer" class="cta-max booking-link booking-vk" aria-label="Записаться на наращивание через ВКонтакте"><svg class="booking-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.9 18.5C5.7 18.5 1.6 13.6 1.4 5.5H5c.2 6 2.8 8.5 4.9 9V5.5h3.4v5.1c2.1-.2 4.3-2.6 5-5.1h3.4c-.6 3.1-2.9 5.5-4.6 6.5 1.7.8 4.3 2.9 5.3 6.5h-3.8c-.8-2.4-2.7-4.3-5.3-4.6v4.6z"/></svg><span>Записаться на наращивание</span></a></div>
             <a href="#price" class="px-6 py-3.5 rounded-full border border-[#1b1b1a] text-xs sm:text-sm font-bold uppercase tracking-wider text-[#1b1b1a] hover:bg-[#1b1b1a] hover:text-white transition">
               Прайс-лист
             </a>
@@ -519,15 +521,10 @@
         Готовы к взгляду, который притягивает внимание?
       </h2>
       <p class="text-sm text-[#d1cec7] max-w-xl mx-auto">
-        Ресничных дел мастер Виктория Руденкова принимает в Краснооктябрьском районе Волгограда. Напишите в мессенджер МАХ, чтобы подобрать удобное время и идеальный эффект.
+        Ресничных дел мастер Виктория Руденкова принимает в Краснооктябрьском районе Волгограда. Напишите в MAX или ВКонтакте, чтобы подобрать удобное время и идеальный эффект.
       </p>
       <div class="pt-2">
-        <a href="https://max.ru/u/f9LHodD0cOLBWJoC9uUm-FlZE81JC3dlVoa8VWN6B4f4lcFpCCd5fZB3dCs"
-           target="_blank" rel="noopener noreferrer"
-           class="cta-max px-8 py-4 text-xs sm:text-sm uppercase tracking-wider">
-          <span>Записаться на наращивание</span>
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
-        </a>
+        <div class="booking-pair"><a href="https://max.ru/u/f9LHodD0cOLBWJoC9uUm-FlZE81JC3dlVoa8VWN6B4f4lcFpCCd5fZB3dCs" target="_blank" rel="noopener noreferrer" class="cta-max booking-link booking-max" aria-label="Записаться на наращивание через MAX"><svg class="booking-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.1 2 2 6.2 2 12c0 3.2 1.1 5.6 2.8 7.4L4 23l4.4-2.1c1.1.4 2.3.6 3.6.6 5.9 0 10-4 10-9.5S17.9 2 12 2Z"/><path fill="#d34364" d="M7 12c0-3 2-5 5-5s5 2 5 5-2 5-5 5c-1 0-1.8-.2-2.5-.6L7 18l.6-3C7.2 14.2 7 13.2 7 12Z"/></svg><span>Записаться на наращивание</span></a><a href="https://vk.ru/viktori__r" target="_blank" rel="noopener noreferrer" class="cta-max booking-link booking-vk" aria-label="Записаться на наращивание через ВКонтакте"><svg class="booking-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.9 18.5C5.7 18.5 1.6 13.6 1.4 5.5H5c.2 6 2.8 8.5 4.9 9V5.5h3.4v5.1c2.1-.2 4.3-2.6 5-5.1h3.4c-.6 3.1-2.9 5.5-4.6 6.5 1.7.8 4.3 2.9 5.3 6.5h-3.8c-.8-2.4-2.7-4.3-5.3-4.6v4.6z"/></svg><span>Записаться на наращивание</span></a></div>
       </div>
     </div>
   </section>
